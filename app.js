@@ -40,7 +40,7 @@ const allowedOrigins = [
   "https://digital-marketing.digitaleliteservices.in",
 ];
 
- //const allowedOrigins = ["http://localhost:3000"];
+//  const allowedOrigins = ["http://localhost:3000"];
 // const allowedOrigins = ["http://localhost:5175", "http://localhost:5174"];
 
 app.use(
@@ -88,7 +88,7 @@ app.use("/bookings", bookingStatusCheck);
 app.use("/admin", adminroutes);
 app.use("/bulkmail", mailPilotRoutes);
 app.use("/digitaleliteservice", digitalEliteRoutes);
-const PORT = 6000;
+const PORT = 5000;
 // const PORT = 3000;
 
 app.listen(PORT, () => {
